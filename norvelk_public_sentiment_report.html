@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>노르벨크 여론 동향 보고서 | Astrahem</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap');
+:root{
+  --paper:#f4f0e7; --paper2:#ebe5d8; --ink:#252c31; --muted:#73766f;
+  --blue:#334a5b; --silver:#9ca9ad; --line:#c9c5b9; --red:#8a554d;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#d8d6d0;color:var(--ink);font-family:'Noto Serif KR',serif;line-height:1.85}
+.sheet{max-width:900px;margin:36px auto;padding:64px 76px 70px;background:var(--paper);box-shadow:0 18px 55px #2222;position:relative;overflow:hidden}
+.sheet:before{content:"";position:absolute;inset:13px;border:1px solid #b9b6aa;pointer-events:none}
+.topline{display:flex;justify-content:space-between;align-items:center;font:11px/1.5 Arial,sans-serif;letter-spacing:2px;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:13px}
+.seal{width:58px;height:58px;border:1px solid var(--silver);border-radius:50%;display:grid;place-items:center;color:var(--blue);font:22px Georgia,serif;margin:30px auto 18px;position:relative}
+.seal:after{content:"";position:absolute;inset:5px;border:1px solid var(--silver);border-radius:50%}
+.kicker{text-align:center;color:var(--red);font-size:11px;letter-spacing:4px;margin:0 0 10px}
+h1{text-align:center;font-family:'Gowun Batang',serif;font-weight:700;font-size:clamp(27px,5vw,42px);letter-spacing:3px;line-height:1.35;margin:0;color:var(--blue)}
+.subtitle{text-align:center;color:var(--muted);font-size:13px;letter-spacing:1px;margin:13px 0 28px}
+.rule{height:1px;background:var(--line);position:relative;margin:28px 0}
+.rule:after{content:"◆";position:absolute;left:50%;top:-10px;transform:translateX(-50%);font-size:12px;color:var(--silver);background:var(--paper);padding:0 12px}
+.lead{font-size:15px;line-height:2.05;text-align:justify;margin:0 auto 34px;max-width:690px}
+.lead:first-letter{float:left;font:52px/0.9 'Gowun Batang',serif;color:var(--red);padding:8px 9px 0 0}
+.section-head{display:flex;align-items:center;gap:14px;margin:38px 0 18px;color:var(--blue)}
+.section-head span{font:10px Arial,sans-serif;letter-spacing:2px;color:var(--red)}
+.section-head h2{font:600 15px 'Noto Serif KR',serif;letter-spacing:2px;margin:0;white-space:nowrap}
+.section-head:after{content:"";height:1px;background:var(--line);flex:1}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.quote{padding:19px 20px 17px;background:#eeeadf;border:1px solid #d8d2c5;position:relative;break-inside:avoid}
+.quote:before{content:"“";position:absolute;top:3px;left:11px;font:38px Georgia,serif;color:#b7c0bf;opacity:.8}
+.quote p{font-size:13px;line-height:1.95;margin:12px 0 15px;text-align:justify}
+.quote footer{border-top:1px solid #d2cbbd;padding-top:10px;color:var(--muted);font-size:10.5px;line-height:1.6}
+.quote footer strong{display:block;color:var(--blue);font-size:11px;font-weight:600}
+.quote.wide{grid-column:1/-1}
+.tag{display:inline-block;font:9px Arial,sans-serif;letter-spacing:1.3px;color:var(--red);border:1px solid #c9aaa2;padding:2px 6px;margin-bottom:3px}
+.summary{margin-top:38px;padding:22px 25px;border:1px solid var(--silver);background:#e9e8e0}
+.summary h2{font:600 13px 'Noto Serif KR',serif;letter-spacing:2px;color:var(--blue);margin:0 0 10px}
+.summary p{font-size:12px;line-height:1.9;margin:0;color:#4e5555}
+.bottom{margin-top:36px;text-align:center;color:var(--muted);font:10px/1.8 Arial,sans-serif;letter-spacing:2px}
+.bottom b{display:block;font:12px 'Gowun Batang',serif;color:var(--blue);letter-spacing:3px;margin-bottom:5px}
+@media(max-width:700px){
+ body{background:var(--paper)}
+ .sheet{margin:0;padding:38px 24px 45px;box-shadow:none}
+ .sheet:before{inset:7px}
+ .quotes{grid-template-columns:1fr}
+ .quote.wide{grid-column:auto}
+ .lead{font-size:14px}
+ .topline{font-size:9px;letter-spacing:1px}
+}
+@media print{
+ body{background:white}
+ .sheet{margin:0 auto;box-shadow:none;max-width:none;padding:42px 52px}
+ .quote{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div class="topline"><span>Imperial Correspondence Office</span><span>ASTRAHEM · NORTH</span></div>
+  <div class="seal">N</div>
+  <p class="kicker">PUBLIC SENTIMENT · SPECIAL DISPATCH</p>
+  <h1>노르벨크 여론 동향 보고서</h1>
+  <p class="subtitle">아르만 디 노르벨크 대공과 로제타 대공비를 둘러싼 여론의 변화</p>
+  <div class="rule"></div>
+
+  <p class="lead">아스트라헴 사교계와 황색 언론, 그리고 북부 영지 안팎에서 쏟아져 나온 반응들은 한 달 전만 해도 상상하기 어려웠던 속도로 여론의 지형을 바꾸어 놓았다. 살롱의 찻잔 너머로, 오페라 극장의 로비에서, 마력 전차 안의 조간신문 위에서 사람들이 주고받는 말들은 제각기 다른 온도와 의도를 품고 있었다.</p>
+
+  <div class="section-head"><span>01 / SALON &amp; COURT</span><h2>사교계와 귀족원의 반응</h2></div>
+  <div class="quotes">
+    <article class="quote"><span class="tag">호의적 여론</span><p>“결국 피도 눈물도 없다던 북부 대공이 무릎을 꿇었다는 거잖아요? 그것도 황궁 시녀 출신 앞에서. 솔직히 처음엔 신분 질서를 어지럽힌다고 혀를 찼는데, 목숨을 걸고 저주를 풀었다는 대목을 읽으니 마음이 좀 달라지더군요. 그런 여자라면 대공비 자리에 앉을 자격이 있지 않겠어요?”</p><footer><strong>자작부인 엘레노어 폰 크란츠</strong>아스트라헴 중앙 살롱</footer></article>
+    <article class="quote"><span class="tag">보수파의 반발</span><p>“낭만적이라고요? 흥, 순진한 소리들 마십시오. 마법과 로맨스로 포장하면 다 덮이는 줄 아나 본데, 본질은 변하지 않습니다. 오블리 가문의 적법한 혼인을 깨고 들어온 자리에 고작 감상적인 이야기를 덧칠해 놓았을 뿐이오. 황실이 이걸 묵인하는 것 자체가 이해가 안 됩니다.”</p><footer><strong>남작 프리드리히 데어 린덴</strong>중앙 귀족원 보수파 모임</footer></article>
+    <article class="quote"><span class="tag">동정과 지지</span><p>“나는 그 기사를 읽고 울었소. 전쟁터에서 동료를 잃어본 사내라면 알 거요. 죽음의 문턱에서 누군가 자기 손을 놓지 않고 끝까지 붙들어 준다는 게 어떤 의미인지. 출신이 뭐가 중요하오. 북부의 방패를 살려낸 분인데.”</p><footer><strong>전직 중대장 하인리히 벡</strong>제국 퇴역 기사단 친목회</footer></article>
+    <article class="quote"><span class="tag">대중문화로 확산</span><p>“저주 해소라니, 마도학적으로도 흥미로운 사례입니다만…… 어쨌든 대중이 원하는 건 복잡한 마나 역학이 아니라 '얼어붙은 심장을 녹인 사랑'이지요. 어제 막을 올린 소극장 연극 표가 벌써 다음 달까지 매진되었다더군요. 나도 한 번 보러 갈 생각입니다.”</p><footer><strong>마도학부 교수</strong>아스트라헴 왕립 아카데미</footer></article>
+  </div>
+
+  <div class="section-head"><span>02 / PUBLIC &amp; PRESS</span><h2>대중문화와 민간의 반응</h2></div>
+  <div class="quotes">
+    <article class="quote"><span class="tag">유행의 확산</span><p>“모조 반지가 상점가에서 불티나게 팔리는 걸 봤어. 은청색 도금에 이상한 줄이 그어진 싸구려인데, 아가씨들이 그걸 끼고 다니면서 자기도 북부 대공 같은 남자를 만나고 싶다고 수군거리더라니까. 세상이 참 우습게 돌아가.”</p><footer><strong>보석 세공사</strong>아스트라헴 상인 길드</footer></article>
+    <article class="quote"><span class="tag">평민층의 호응</span><p>“어머니, 나도 그 연극 보러 가고 싶어요. 30미터 아래로 떨어졌는데도 안 죽고 살아 돌아온 여자 이야기라며? 진짜 마법사보다 더 대단한 것 같아!”</p><footer><strong>평민 소녀</strong>아스트라헴 시내</footer></article>
+  </div>
+
+  <div class="section-head"><span>03 / THE NORTH</span><h2>노르벨크 영지 내부의 기류</h2></div>
+  <div class="quotes">
+    <article class="quote"><span class="tag">영지민의 태도 변화</span><p>“대공비 전하께서 열병으로 앓으실 때 대공께서 직접 찬물 수건을 갈아주셨다는 대목 말입니다. 솔직히 그분 성정에 그런 다정함이 있을 거라고는 상상도 못 했는데…… 사람 일은 역시 모르는 겁니다. 우리 영지에서도 이제 대공비 전하를 함부로 입에 올리는 자는 없을 겁니다.”</p><footer><strong>상단주</strong>노르벨크 영지</footer></article>
+    <article class="quote"><span class="tag">내부 증언</span><p>“실제 대공저에 있는 사람들은 다 알지 않나. 그 두 분이 얼마나 조용하고 단단하게 서로를 지키는지. 신문에 난 것처럼 요란한 사랑은 아니어도, 적어도 가짜는 아니라는 걸 우리는 다 본다.”</p><footer><strong>익명의 시종</strong>노르벨크 대공저</footer></article>
+    <article class="quote wide"><span class="tag">정치적 파장</span><p>“칼텐베르크 가문에서도 이번 여론을 꽤 신경 쓰는 눈치더군요. 영지 회의에서 기권표를 던졌던 게 괜히 긁어 부스럼이 될까 봐 조심하는 분위기입니다. 명분이 북부 쪽으로 완전히 기울었으니까요.”</p><footer><strong>하급 관리</strong>노르벨크 영지</footer></article>
+  </div>
+
+  <div class="section-head"><span>04 / POLITICAL REVERBERATION</span><h2>정치권과 외교가의 관측</h2></div>
+  <div class="quotes">
+    <article class="quote"><span class="tag">오블리 가문의 침묵</span><p>“오블리 백작가 쪽에서는 이 상황에 대해 일언반구도 없더군요. 하긴, 딸의 이혼을 정치적 무기로 쓰려던 참에 이런 구원 서사가 터져 나왔으니 입장이 난처할 수밖에요. 사교계 동정이 전부 북부 쪽으로 쏠리고 있는데 섣불리 나섰다간 역풍을 맞을 테니까.”</p><footer><strong>익명 서기관</strong>황실 비서실</footer></article>
+    <article class="quote"><span class="tag">사교계의 자기검열</span><p>“시녀 출신이 대공비가 되었다는 사실에 배가 아픈 귀족 부인들이 한둘이 아닐 겁니다. 하지만 지금 대놓고 비난했다간 '생명의 은인을 모욕하는 몰상식한 자'로 낙인찍히기 딱 좋죠. 당분간은 다들 입을 다물고 눈치만 볼 겁니다.”</p><footer><strong>가십 컬럼니스트</strong>아스트라헴 사교계</footer></article>
+    <article class="quote"><span class="tag">대외적 이해관계</span><p>“결국 가장 이득을 본 건 황실이 아닐까요. 북부가 안정되었고, 대공은 살아남았으며, 제국민들은 새로운 영웅담에 열광하고 있으니까요. 그 대공비라는 분이 정말 대단한 운을 타고났거나, 아니면 우리가 모르는 무언가가 더 있거나 둘 중 하나겠죠.”</p><footer><strong>참사관</strong>루미아르 공국 외교 사절단</footer></article>
+  </div>
+
+  <div class="summary">
+    <h2>관측 메모 · EDITORIAL NOTE</h2>
+    <p>현재의 여론은 귀족 사회의 신분적 반감이 소멸했다기보다, 공개적으로 표출하기 어려운 분위기로 이동한 것으로 보인다. 반면 대중층에서는 구원 서사가 연극과 유행품으로 재생산되며 호감이 확산되고 있으며, 노르벨크 내부에서는 대공 부부의 사적인 모습에 대한 증언이 대공비의 정당성을 보강하고 있다. 오블리 가문과 칼텐베르크 가문의 침묵 및 신중한 태도는 이 변화가 사교계의 화제에 그치지 않고 정치적 부담으로 번지고 있음을 시사한다.</p>
+  </div>
+  <div class="bottom"><b>— NORVELK —</b>CONFIDENTIAL SOCIAL &amp; POLITICAL OBSERVATION<br>ASTRAHEM · IMPERIAL ERA</div>
+</main>
+</body>
+</html>
